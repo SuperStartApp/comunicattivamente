@@ -75,3 +75,20 @@ legend{font-size:13px;font-weight:500;max-width:100%}
 @media(max-width:850px){.hero{grid-template-columns:1fr;gap:36px;padding-block:60px}.cards{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(2,1fr)}.nav{flex-wrap:wrap;gap:10px}.nav nav{gap:16px}.section{padding-block:60px}}
 @media(max-width:600px){.wrap{width:calc(100% - 32px)}.hero{padding-block:42px}.cards,.lab-grid,.book{grid-template-columns:1fr}.steps{gap:16px}.panel{padding:20px}.book-cover{width:180px}.book{gap:35px}.nav nav{font-size:11px;gap:13px}.nav{padding-block:12px}.actions a{width:100%}.diagram{padding:20px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* Branding consulenziale e casi di progetto */
+.hero .hero-promise{font-size:clamp(19px,2.1vw,25px);line-height:1.35;color:var(--ink);font-weight:600;margin-top:24px}
+.hero-promise strong{color:var(--red)}
+.perspective{background:var(--ink);color:white;padding-block:64px;text-align:center}
+.perspective h2{max-width:1000px;margin:0 auto;font-size:clamp(26px,3.8vw,46px);line-height:1.25}
+.perspective .eyebrow{color:#e8c9bc}.perspective em{display:inline-block;color:#e8c9bc;margin-top:12px}
+.approach .cards svg{color:var(--red);width:30px;height:30px;margin-bottom:16px}
+.approach>p{max-width:850px}.approach .statement{max-width:none}
+.project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:30px;align-items:stretch}
+.project-card{padding:0;overflow:hidden;display:flex;flex-direction:column}
+.project-card figure{margin:0;background:#f4f0e9}
+.project-card img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#f4f0e9}
+.project-card figcaption{font-size:11px;color:var(--muted);padding:6px 16px;text-align:right}
+.project-copy{padding:26px;display:flex;flex-direction:column;flex:1}.project-copy .project-name{margin-top:auto;color:var(--ink);font-weight:700;margin-bottom:6px}
+.project-copy .textlink{align-self:flex-start}.project-copy h3{line-height:1.3}
+@media(max-width:600px){.project-grid{grid-template-columns:1fr}.project-copy{padding:20px}.perspective{padding-block:42px}}
