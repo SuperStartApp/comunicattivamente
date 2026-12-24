@@ -12,6 +12,7 @@ button,a,input{touch-action:manipulation}
 .nav{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-block:20px}
 .brand{font-size:clamp(19px,2.4vw,27px);font-weight:800;letter-spacing:-.065em;white-space:nowrap}
 .brand span,.red{color:var(--red)}
+.site-header .brand::before{content:"";display:inline-block;width:clamp(32px,3.8vw,42px);aspect-ratio:1;background:url("/favicon.ico?v=ca1") center/contain no-repeat;vertical-align:middle;margin-right:10px;transform:translateY(-.08em)}
 .nav nav{display:flex;gap:25px;font-size:13px;font-weight:600;flex-wrap:wrap}
 .nav nav a:hover,.textlink:hover{color:var(--red)}
 .hero{display:grid;grid-template-columns:1.35fr .85fr;align-items:center;gap:70px;padding-block:95px 105px}
